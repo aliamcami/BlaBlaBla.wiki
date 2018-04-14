@@ -1,5 +1,5 @@
 # English Sentence Generator
-It generate random sentences in english
+This generates random sentences in english
 <details><summary> Examples </summary>
      0 - You are in Lithuania
      1 - You are at the office from Slovakia
