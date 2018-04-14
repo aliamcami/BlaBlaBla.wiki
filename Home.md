@@ -18,3 +18,9 @@ These are the classes that produce and returns random sentences. All must implem
 One wordList for each language implemented. 
 - PtBrWordList
 - EnWordList
+
+## Extensions
+There are some extensions used on this Framework:
+ARRAY: .random()
+INT: .random()
+STRING: .concat(String...), .capitalizingFirstLetter()
