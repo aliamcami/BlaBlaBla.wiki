@@ -21,6 +21,6 @@ One wordList for each language implemented.
 
 ## Extensions
 There are some extensions used on this Framework:
-ARRAY: .random()
-INT: .random()
-STRING: .concat(String...), .capitalizingFirstLetter()
+- ARRAY: .random()
+- INT: .random()
+- STRING: .concat(String...), .capitalizingFirstLetter()
