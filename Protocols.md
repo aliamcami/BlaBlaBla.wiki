@@ -12,7 +12,7 @@ Ps.: Since the framework is build as static, there is an extension for SentenceG
 
 # WordListProtocol
 Defines the main wordlists needed to build the sentences.
-- static var countries: [String] {get}<br>
+- static var countries: [String] {get}
 <br>List of continents, countries, states, cities... 
 - static var places: [String] {get}
 <br>List of places contained in any city.
