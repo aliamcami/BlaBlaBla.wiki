@@ -2,24 +2,24 @@
 This generates random sentences in english
 <details><summary> Examples </summary>
      0 - You are in Lithuania
-     1 - You are at the office from Slovakia
-     2 - You are at the barber shop destroying a towel
-     3 - You are worshipping a unsightly rabbit at the café
-     4 - You are with a wet heron damaging a towel at the capital
-     5 - You are sitting on a single bed with a camel in Philippines
-     6 - You are flying on a plate in Croatia
-     7 - You are kissing a short hydra in Georgia
-     8 - You are seeing
-     9 - You are a lion
-     10 - You are orange at the barbecue restaurant
-     11 - You are a short dragon at the gallery
-     12 - You are a kind fish destroying a pad
-     13 - You are a iguana selling a broom at the movies
-     14 - You are drying a wardrobe
-     15 - You are hugging a toothbrush with a dirty zebra
-     16 - You are repairing a nervous raccoon
-     17 - You are complaining to a tarantula that's repairing a radio
-     18 - You are a raccoon from Iran
+     <br>1 - You are at the office from Slovakia
+     <br>2 - You are at the barber shop destroying a towel
+<br>     3 - You are worshipping a unsightly rabbit at the café
+<br>     4 - You are with a wet heron damaging a towel at the capital
+<br>     5 - You are sitting on a single bed with a camel in Philippines
+<br>     6 - You are flying on a plate in Croatia
+<br>     7 - You are kissing a short hydra in Georgia
+<br>     8 - You are seeing
+<br>     9 - You are a lion
+<br>     10 - You are orange at the barbecue restaurant
+<br>     11 - You are a short dragon at the gallery
+<br>     12 - You are a kind fish destroying a pad
+<br>     13 - You are a iguana selling a broom at the movies
+<br>     14 - You are drying a wardrobe
+<br>     15 - You are hugging a toothbrush with a dirty zebra
+<br>     16 - You are repairing a nervous raccoon
+<br>     17 - You are complaining to a tarantula that's repairing a radio
+<br>     18 - You are a raccoon from Iran
 </details>
 
 ## Functions
@@ -104,4 +104,3 @@ Ex.: You are choosing a zealous fairy using holding a desk<br>
 <details><summary>.rdmAreAnimalFromCountry</summary>
 Ex.: You are a mermaid from Wyoming<br>
 </details>
-
