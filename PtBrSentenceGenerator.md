@@ -2,17 +2,17 @@
 This generates random sentences in Brazilian Portuguese
 
 <details><summary> Examples </summary>
-0 - Você é um pikachu
-1 - Você é um elfo indo para uma rodoviária do vaticano
-2 - Você é um cachorro confiante
-3 - Você é um jabuti e está na indonésia
-4 - Você é um gnomo horrível e está segurando uma lava louças
-5 - Você é um anão normal segurando um banco
-6 - Você está indo para uma praça da coreia do norte com um ciclope
-7 - Você está ajudando um gambá apaixonado limpando um mercado
-8 - Você está cortando um fio dental
-9 - Você está acompanhando uma pantera
-10 - Você está com uma frigideira enquanto dança um passarinho perdido
+<br>0 - Você é um pikachu
+<br>1 - Você é um elfo indo para uma rodoviária do vaticano
+<br>2 - Você é um cachorro confiante
+<br>3 - Você é um jabuti e está na indonésia
+<br>4 - Você é um gnomo horrível e está segurando uma lava louças
+<br>5 - Você é um anão normal segurando um banco
+<br>6 - Você está indo para uma praça da coreia do norte com um ciclope
+<br>7 - Você está ajudando um gambá apaixonado limpando um mercado
+<br>8 - Você está cortando um fio dental
+<br>9 - Você está acompanhando uma pantera
+<br>10 - Você está com uma frigideira enquanto dança um passarinho perdido
 </details>
 
 ## Functions
